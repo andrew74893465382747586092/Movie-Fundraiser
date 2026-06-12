@@ -1,0 +1,12 @@
+*** Movie Fundraiser Ticket data for 2026-06-12 ***
+--- Ticket Details ---
+
+Name   |    Ticket Cost   |    Surcharge   |    Profit
+-------------------------------------------------------
+andrew      $10.50         $0.00        $10.50     $5.50
+yy          $10.50         $0.00        $10.50     $5.50
+hh          $10.50         $0.00        $10.50     $5.50
+hh          $10.50         $0.00        $10.50     $5.50
+hh          $10.50         $0.00        $10.50     $5.50
+Total Profit: $27.50
+Total paid: $52.50
